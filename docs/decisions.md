@@ -17,3 +17,12 @@
 - **Dialog behavior:** Modal and Drawer share one dialog implementation with Escape/backdrop dismissal, focus restoration, focus containment, and body scroll locking.
 - **Component organization:** Primitives, composites, and layout components each have a shared CSS file per tier to keep visual rules centralized while allowing pages to compose documented components.
 - **Responsive navigation:** The styleguide uses bottom navigation on small screens and moves it above content at the medium breakpoint; CSS custom properties cannot currently be used directly in media queries, so breakpoint values are repeated from the token scale there.
+
+## Phase 2 — Backend API and sample data
+
+- **In-memory repository:** Seed JSON is materialized into isolated in-memory repositories behind repository functions. This keeps the prototype easy to run and test while allowing a later storage replacement.
+- **Relative loan dates:** Loan seed records use `dueInDays` and optional `returnedDaysAgo`; the seed builder converts them to ISO timestamps from an injected clock. Alert records are generated from outstanding loans at startup.
+- **Demo student identity in reservation requests:** `POST /api/reservations` requires both `studentId` and `bookId` until Phase 3 adds the mock student context. The planned request body mentions only `bookId`, so the endpoint table now documents the actual shape.
+- **Seed catalogue:** Added 50 fictional titles and eight fictional student profiles. `copiesAvailable` is derived from total copies minus outstanding seeded loans, which gives deterministic availability conflicts.
+- **API envelopes:** Successful collection routes return `data`; book search additionally returns pagination metadata. Errors share the planned `error` envelope and include a per-request UUID in the response and `X-Request-Id` header.
+- **Simulation controls:** `?simulate=slow|error` is available outside production. The slow delay defaults to one second and can be shortened with `SIMULATED_LATENCY_MS` for tests or demos.

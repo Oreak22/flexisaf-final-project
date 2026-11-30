@@ -174,7 +174,7 @@ Start with JSON seed files loaded into an in-memory repository layer (easy to ru
 | ------ | ---------------------------------------------- | ---------------------------------------------------------- |
 | GET    | `/api/books?q=&genre=&level=&available=&page=` | Search / filter books                                      |
 | GET    | `/api/books/:id`                               | Book detail                                                |
-| POST   | `/api/reservations`                            | Create reservation request (`bookId`)                      |
+| POST   | `/api/reservations`                            | Create reservation request (`studentId`, `bookId`)         |
 | GET    | `/api/reservations?studentId=`                 | List my reservations                                       |
 | DELETE | `/api/reservations/:id`                        | Cancel reservation                                         |
 | GET    | `/api/students/:id/loans`                      | Borrowing history (filter by status)                       |
@@ -287,11 +287,11 @@ Each phase ends with working, committed code, passing tests, and a short README 
 
 ### Phase 2 — Backend API & Sample Data
 
-- [ ] Create seed data: ~40–60 books (varied genres, themes, reading levels), ~8 students, loans (including overdue and due-soon cases), a few reservations.
-- [ ] Repository layer + services; implement books, reservations, loans, alerts endpoints.
-- [ ] Validation, central error handler, `AppError`, request IDs, standard error format.
-- [ ] Simulated latency/failure toggles for dev.
-- [ ] Supertest integration tests for every endpoint, including error cases.
+- [x] Create seed data: ~40–60 books (varied genres, themes, reading levels), ~8 students, loans (including overdue and due-soon cases), a few reservations.
+- [x] Repository layer + services; implement books, reservations, loans, alerts endpoints.
+- [x] Validation, central error handler, `AppError`, request IDs, standard error format.
+- [x] Simulated latency/failure toggles for dev.
+- [x] Supertest integration tests for every endpoint, including error cases.
 - **Done when:** all endpoints documented (in README) and tests pass for happy and failure paths.
 
 ### Phase 3 — Frontend Data Layer & Async Foundation

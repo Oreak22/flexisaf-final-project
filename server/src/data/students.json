@@ -1,0 +1,50 @@
+[
+  {
+    "id": "student-001",
+    "name": "Amina Yusuf",
+    "gradeLevel": 5,
+    "readingLevel": "intermediate"
+  },
+  {
+    "id": "student-002",
+    "name": "Leo Martin",
+    "gradeLevel": 4,
+    "readingLevel": "developing"
+  },
+  {
+    "id": "student-003",
+    "name": "Nora Okafor",
+    "gradeLevel": 7,
+    "readingLevel": "advanced"
+  },
+  {
+    "id": "student-004",
+    "name": "Sam Rivera",
+    "gradeLevel": 3,
+    "readingLevel": "beginner"
+  },
+  {
+    "id": "student-005",
+    "name": "Maya Chen",
+    "gradeLevel": 6,
+    "readingLevel": "intermediate"
+  },
+  {
+    "id": "student-006",
+    "name": "Omar Bello",
+    "gradeLevel": 8,
+    "readingLevel": "advanced"
+  },
+  {
+    "id": "student-007",
+    "name": "Zoe Patel",
+    "gradeLevel": 4,
+    "readingLevel": "developing"
+  },
+  {
+    "id": "student-008",
+    "name": "Eli Thompson",
+    "gradeLevel": 5,
+    "readingLevel": "beginner"
+  }
+]

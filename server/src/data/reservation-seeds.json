@@ -1,0 +1,44 @@
+[
+  {
+    "id": "reservation-001",
+    "studentId": "student-001",
+    "bookId": "book-001",
+    "status": "pending",
+    "createdDaysAgo": 1
+  },
+  {
+    "id": "reservation-002",
+    "studentId": "student-002",
+    "bookId": "book-002",
+    "status": "ready",
+    "createdDaysAgo": 2
+  },
+  {
+    "id": "reservation-003",
+    "studentId": "student-003",
+    "bookId": "book-030",
+    "status": "pending",
+    "createdDaysAgo": 3
+  },
+  {
+    "id": "reservation-004",
+    "studentId": "student-004",
+    "bookId": "book-031",
+    "status": "cancelled",
+    "createdDaysAgo": 5
+  },
+  {
+    "id": "reservation-005",
+    "studentId": "student-005",
+    "bookId": "book-032",
+    "status": "fulfilled",
+    "createdDaysAgo": 7
+  },
+  {
+    "id": "reservation-006",
+    "studentId": "student-006",
+    "bookId": "book-033",
+    "status": "expired",
+    "createdDaysAgo": 20
+  }
+]
