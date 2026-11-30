@@ -278,11 +278,11 @@ Each phase ends with working, committed code, passing tests, and a short README 
 
 ### Phase 1 — Design System & Component Library
 
-- [ ] Implement `tokens.css` (colours, fonts, spacing, radius, shadows, breakpoints); load fonts.
-- [ ] Build Tier 1 primitives, then Tier 2 composites (including `Toast`, `Banner`, `Modal`, `EmptyState`, `ErrorState`, `Skeleton`).
-- [ ] Build layout components (`AppShell`, `NavBar`, `PageContainer`) with mobile-first responsiveness.
-- [ ] Create `/styleguide` page showing every component and variant.
-- [ ] Unit tests for primitives and composites; accessibility checks (axe).
+- [x] Implement `tokens.css` (colours, fonts, spacing, radius, shadows, breakpoints); load fonts.
+- [x] Build Tier 1 primitives, then Tier 2 composites (including `Toast`, `Banner`, `Modal`, `EmptyState`, `ErrorState`, `Skeleton`).
+- [x] Build layout components (`AppShell`, `NavBar`, `PageContainer`) with mobile-first responsiveness.
+- [x] Create `/styleguide` page showing every component and variant.
+- [x] Unit tests for primitives and composites; accessibility checks (axe).
 - **Done when:** all shared components render in the styleguide, tested, responsive from 360px up.
 
 ### Phase 2 — Backend API & Sample Data

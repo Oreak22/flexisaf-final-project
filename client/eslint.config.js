@@ -11,6 +11,8 @@ export default [
       parserOptions: { ecmaFeatures: { jsx: true } },
       globals: {
         window: "readonly",
+        HTMLCanvasElement: "readonly",
+        HTMLElement: "readonly",
         document: "readonly",
         console: "readonly",
         process: "readonly",

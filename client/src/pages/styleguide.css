@@ -1,0 +1,28 @@
+.styleguide-page {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.styleguide-section {
+  display: grid;
+  gap: var(--space-4);
+  border-block-start: var(--border-width) solid var(--color-border);
+  padding-block-start: var(--space-5);
+}
+
+.styleguide-section__heading {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.styleguide-section__heading h2 {
+  font-size: var(--text-h3);
+}
+
+.styleguide-section__heading p {
+  color: var(--color-text-muted);
+}
+
+.styleguide-row {
+  flex-wrap: wrap;
+}

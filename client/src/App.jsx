@@ -1,9 +1,17 @@
+import { AppShell } from "./components/layout/index.jsx";
+import { ToastProvider } from "./components/common/index.jsx";
+import StyleguidePage from "./pages/StyleguidePage.jsx";
+
+/** Root application composition. */
 function App() {
+  const activePath =
+    window.location.pathname === "/" ? "/styleguide" : window.location.pathname;
   return (
-    <main>
-      <h1>School Library</h1>
-      <p>Your library self-service app is getting ready.</p>
-    </main>
+    <ToastProvider>
+      <AppShell activePath={activePath}>
+        <StyleguidePage />
+      </AppShell>
+    </ToastProvider>
   );
 }
 
