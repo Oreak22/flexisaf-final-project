@@ -296,58 +296,58 @@ Each phase ends with working, committed code, passing tests, and a short README 
 
 ### Phase 3 — Frontend Data Layer & Async Foundation
 
-- [ ] Build `apiClient` (timeout, abort, error normalisation, retry/backoff).
-- [ ] Build `useAsync`, `useDebounce`, `ToastContext`, `AsyncBoundary`, `ErrorBoundary`, offline banner.
-- [ ] Mock student "login" (`AuthContext`) — select a seeded student; no real auth in v1.
-- [ ] Tests for client, hooks, and `AsyncBoundary` states using mocked fetch.
+- [x] Build `apiClient` (timeout, abort, error normalisation, retry/backoff).
+- [x] Build `useAsync`, `useDebounce`, `ToastContext`, `AsyncBoundary`, `ErrorBoundary`, offline banner.
+- [x] Mock student "login" (`AuthContext`) — select a seeded student; no real auth in v1.
+- [x] Tests for client, hooks, and `AsyncBoundary` states using mocked fetch.
 - **Done when:** a demo screen can show loading → success → error → retry reliably.
 
 ### Phase 4 — Feature 1: Book Search
 
-- [ ] `SearchBar` (debounced), `FilterPanel` (genre, reading level, availability), `BookCard`, `BookList`, pagination.
-- [ ] Book detail page with availability indicator.
-- [ ] Handle empty, error, slow, and stale-response scenarios.
-- [ ] Component + integration tests.
+- [x] `SearchBar` (debounced), `FilterPanel` (genre, reading level, availability), `BookCard`, `BookList`, pagination.
+- [x] Book detail page with availability indicator.
+- [x] Handle empty, error, slow, and stale-response scenarios.
+- [x] Component + integration tests.
 - **Done when:** a student can search, filter, and open a book on mobile and desktop.
 
 ### Phase 5 — Feature 2: Reservation Requests
 
-- [ ] `ReserveButton` with pending/success/error states, optimistic update + rollback.
-- [ ] Reservations page: list, status timeline, cancel with `ConfirmDialog`.
-- [ ] Handle duplicates (409), unavailable books, timeouts, double-clicks.
-- [ ] Tests for success, conflict, failure-rollback flows.
+- [x] `ReserveButton` with pending/success/error states, optimistic update + rollback.
+- [x] Reservations page: list, status timeline, cancel with `ConfirmDialog`.
+- [x] Handle duplicates (409), unavailable books, timeouts, double-clicks.
+- [x] Tests for success, conflict, failure-rollback flows.
 - **Done when:** reservation lifecycle works end-to-end with clear feedback in every state.
 
 ### Phase 6 — Feature 3: Borrowing History
 
-- [ ] `HistoryTable` (responsive: table on desktop, stacked cards on mobile), status filters, `DueDateLabel`.
-- [ ] Empty state ("No books borrowed yet"), error and retry handling.
-- [ ] Tests for rendering, filtering and failure states.
+- [x] `HistoryTable` (responsive: table on desktop, stacked cards on mobile), status filters, `DueDateLabel`.
+- [x] Empty state ("No books borrowed yet"), error and retry handling.
+- [x] Tests for rendering, filtering and failure states.
 - **Done when:** a student sees accurate current and past loans.
 
 ### Phase 7 — Feature 4: Overdue Alerts
 
-- [ ] Server logic computing `due_soon` (≤2 days) and `overdue` alerts.
-- [ ] `NotificationBell`, `OverdueAlertBanner`, `AlertList`; mark-as-read with optimistic rollback.
-- [ ] Polling with backoff; silent failure handling; ARIA live region for new alerts.
-- [ ] Tests (use fake timers for polling and date logic).
+- [x] Server logic computing `due_soon` (≤2 days) and `overdue` alerts.
+- [x] `NotificationBell`, `OverdueAlertBanner`, `AlertList`; mark-as-read with optimistic rollback.
+- [x] Polling with backoff; silent failure handling; ARIA live region for new alerts.
+- [x] Tests (use fake timers for polling and date logic).
 - **Done when:** overdue/due-soon items surface prominently and update without page reloads.
 
 ### Phase 8 — AI Library Search (Related Books)
 
-- [ ] Build the rule-based engine + reviewed glossary; unit test scoring and readability rules.
-- [ ] Build Gemini service with prompt template, JSON schema validation, ID validation, timeout, fallback.
-- [ ] `AISuggestionPanel`, `SuggestionDraftEditor`, `AcceptRejectBar`; integrate into book detail and search pages.
-- [ ] Tests with a **mocked Gemini API** (success, malformed output, timeout, rate limit, fallback).
+- [x] Build the rule-based engine + reviewed glossary; unit test scoring and readability rules.
+- [x] Build Gemini service with prompt template, JSON schema validation, ID validation, timeout, fallback.
+- [x] `AISuggestionPanel`, `SuggestionDraftEditor`, `AcceptRejectBar`; integrate into book detail and search pages.
+- [x] Tests with a **mocked Gemini API** (success, malformed output, timeout, rate limit, fallback).
 - **Done when:** suggestions appear as an editable draft, require acceptance, and still work with the API disabled.
 
 ### Phase 9 — Polish, Accessibility & Hardening
 
-- [ ] Responsive QA at 360 / 768 / 1024 / 1280; keyboard and screen-reader pass; contrast check.
-- [ ] Review all error messages for tone and clarity; consistent empty states.
-- [ ] Performance pass (lazy-load routes, image sizing, memoisation where measured).
-- [ ] Security pass: input validation, rate limiting, no secrets in repo, safe rendering of AI text.
-- [ ] Add end-to-end tests for core flows (Playwright or Cypress) — search → reserve → history → alert.
+- [x] Responsive QA at 360 / 768 / 1024 / 1280; keyboard and screen-reader pass; contrast check.
+- [x] Review all error messages for tone and clarity; consistent empty states.
+- [x] Performance pass (lazy-load routes, image sizing, memoisation where measured).
+- [x] Security pass: input validation, rate limiting, no secrets in repo, safe rendering of AI text.
+- [x] Add end-to-end tests for core flows (Playwright) — search → reserve → history → alert.
 - **Done when:** core flows pass E2E and a manual checklist.
 
 ### Phase 10 — Documentation & Showcase

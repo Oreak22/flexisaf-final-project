@@ -1,23 +1,20 @@
+import { NavLink } from "react-router-dom";
 import { Icon } from "../ui/index.jsx";
 import "./layout.css";
 
-const defaultLinks = [
-  { href: "/styleguide", label: "Styleguide", icon: "book" },
-];
+const defaultLinks = [{ href: "/books", label: "Discover", icon: "search" }];
 
 /** Shared page frame with header, responsive navigation, and content area. */
-export function AppShell({ children, navItems = defaultLinks, activePath }) {
+export function AppShell({
+  children,
+  navItems = defaultLinks,
+  activePath,
+  actions,
+}) {
   return (
     <div className="layout-app-shell">
-      <Header>
-        <a
-          aria-label="School Library home"
-          className="layout-brand"
-          href="/styleguide"
-        >
-          <Icon name="book" />
-          <span>School Library</span>
-        </a>
+      <Header actions={actions}>
+        <span aria-hidden="true" />
       </Header>
       <div className="layout-app-shell__body">
         <NavBar activePath={activePath} items={navItems} />
@@ -37,23 +34,15 @@ export function Header({ children, actions }) {
   );
 }
 
-/** Navigation that stays at the bottom on phones and moves to the top on wider screens. */
-export function NavBar({
-  items = defaultLinks,
-  activePath = window.location.pathname,
-}) {
+/** Primary sidebar navigation that collapses labels on narrow screens. */
+export function NavBar({ items = defaultLinks }) {
   return (
     <nav aria-label="Main navigation" className="layout-nav">
       {items.map((item) => (
-        <a
-          aria-current={activePath === item.href ? "page" : undefined}
-          className="layout-nav__link"
-          href={item.href}
-          key={item.href}
-        >
+        <NavLink className="layout-nav__link" key={item.href} to={item.href}>
           {item.icon ? <Icon name={item.icon} /> : null}
           <span>{item.label}</span>
-        </a>
+        </NavLink>
       ))}
     </nav>
   );

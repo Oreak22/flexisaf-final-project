@@ -12,7 +12,10 @@ function matchesText(value, query) {
 
 function currentLoanStatus(loan, now) {
   if (loan.returnedAt) return "returned";
-  return new Date(loan.dueAt) < now ? "overdue" : "active";
+  const dueAt = new Date(loan.dueAt);
+  const endOfDueDay = new Date(dueAt);
+  endOfDueDay.setHours(23, 59, 59, 999);
+  return endOfDueDay < now ? "overdue" : "active";
 }
 
 /** Business rules for catalogue, reservation, loan, and alert endpoints. */
@@ -148,9 +151,12 @@ function createLibraryService({
 
     listAlerts(studentId) {
       requireStudent(studentId);
-      return repository
-        .listAlerts(studentId)
-        .sort((left, right) => right.message.localeCompare(left.message));
+      const priority = { overdue: 0, due_soon: 1 };
+      return repository.listAlerts(studentId).sort((left, right) => {
+        const typeDifference =
+          (priority[left.type] ?? 2) - (priority[right.type] ?? 2);
+        return typeDifference || left.message.localeCompare(right.message);
+      });
     },
 
     markAlertRead(alertId) {

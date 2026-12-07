@@ -43,13 +43,19 @@ function createSeedData(now = new Date()) {
     }
   }
 
-  const seededBooks = books.map((book) => ({
-    ...book,
-    copiesAvailable: Math.max(
-      0,
-      book.copiesTotal - (activeLoanCounts.get(book.id) || 0),
-    ),
-  }));
+  const seededBooks = books.map((book) => {
+    const coverText = encodeURIComponent(book.title);
+    return {
+      ...book,
+      coverUrl:
+        book.coverUrl ||
+        `https://placehold.co/600x900/2A4D7C/FFFFFF/png?text=${coverText}`,
+      copiesAvailable: Math.max(
+        0,
+        book.copiesTotal - (activeLoanCounts.get(book.id) || 0),
+      ),
+    };
+  });
 
   const reservations = reservationSeeds.map((seed) => {
     const createdAt = addDays(now, -seed.createdDaysAgo);

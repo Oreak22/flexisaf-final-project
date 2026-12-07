@@ -1,0 +1,46 @@
+.reservation-list {
+  margin-block-start: var(--space-4);
+}
+.reservation-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.reservation-card h2 {
+  margin-block: var(--space-1);
+  font-size: var(--text-h4);
+}
+.reservation-card h2 a {
+  text-decoration: none;
+}
+.reservation-card__eyebrow {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+.reservation-card__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.reserve-button-wrap {
+  display: grid;
+  width: 100%;
+  justify-items: stretch;
+  gap: var(--space-2);
+}
+.reserve-button-wrap > .ui-button {
+  width: 100%;
+}
+.reserve-button-error {
+  color: var(--color-danger);
+}
+@media (max-width: 30rem) {
+  .reservation-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .reservation-card__actions {
+    justify-content: space-between;
+  }
+}

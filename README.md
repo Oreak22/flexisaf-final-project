@@ -4,9 +4,9 @@ A responsive school library prototype for book search, reservations, borrowing h
 
 ## Project status
 
-The project is in **Phase 2: Backend API & Sample Data**. The client uses React and Vite; the API uses Node.js and Express. The shared `Reading Nook` design system is available at `/styleguide`. See [plan.md](./plan.md) for the phased roadmap.
+The project is in **Phase 8: AI Library Search**. The client uses React, Vite, React Router, and Axios; the API uses Node.js and Express. Search is at `/books`, details at `/books/:bookId`, reservations at `/reservations`, history at `/history`, alerts at `/alerts`, the design system at `/styleguide`, and the async demo at `/phase-3`. AI drafts appear on book detail pages and require acceptance. See [plan.md](./plan.md) for the phased roadmap.
 
-Phase 1 centralizes visual values in CSS tokens, bundles the three planned fonts locally, and groups reusable UI styles by component tier. Phase 2 adds a seeded, in-memory API for books, reservations, loans, and alerts. Implementation choices are recorded in [docs/decisions.md](./docs/decisions.md).
+Phase 1 centralizes visual values in CSS tokens, bundles the three planned fonts locally, and groups reusable UI styles by component tier. Phase 2 adds a seeded, in-memory API for books, reservations, loans, and alerts. Phase 3 adds the API client, async state hook, debouncing, mock student selection, offline feedback, and consistent loading/error/empty boundaries. Implementation choices are recorded in [docs/decisions.md](./docs/decisions.md).
 
 ## Requirements
 
