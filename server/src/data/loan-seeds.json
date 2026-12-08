@@ -1,0 +1,152 @@
+[
+  {
+    "id": "loan-001",
+    "studentId": "student-001",
+    "bookId": "book-001",
+    "dueInDays": -4
+  },
+  {
+    "id": "loan-002",
+    "studentId": "student-001",
+    "bookId": "book-002",
+    "dueInDays": 1
+  },
+  {
+    "id": "loan-003",
+    "studentId": "student-001",
+    "bookId": "book-003",
+    "dueInDays": -10,
+    "returnedDaysAgo": 6
+  },
+  {
+    "id": "loan-004",
+    "studentId": "student-002",
+    "bookId": "book-004",
+    "dueInDays": -1
+  },
+  {
+    "id": "loan-005",
+    "studentId": "student-002",
+    "bookId": "book-005",
+    "dueInDays": 2
+  },
+  {
+    "id": "loan-006",
+    "studentId": "student-002",
+    "bookId": "book-006",
+    "dueInDays": -14,
+    "returnedDaysAgo": 4
+  },
+  {
+    "id": "loan-007",
+    "studentId": "student-003",
+    "bookId": "book-007",
+    "dueInDays": 12
+  },
+  {
+    "id": "loan-008",
+    "studentId": "student-003",
+    "bookId": "book-008",
+    "dueInDays": 0
+  },
+  {
+    "id": "loan-009",
+    "studentId": "student-003",
+    "bookId": "book-009",
+    "dueInDays": -20
+  },
+  {
+    "id": "loan-010",
+    "studentId": "student-004",
+    "bookId": "book-010",
+    "dueInDays": 7
+  },
+  {
+    "id": "loan-011",
+    "studentId": "student-004",
+    "bookId": "book-011",
+    "dueInDays": -2
+  },
+  {
+    "id": "loan-012",
+    "studentId": "student-004",
+    "bookId": "book-012",
+    "dueInDays": -9,
+    "returnedDaysAgo": 2
+  },
+  {
+    "id": "loan-013",
+    "studentId": "student-005",
+    "bookId": "book-013",
+    "dueInDays": 1
+  },
+  {
+    "id": "loan-014",
+    "studentId": "student-005",
+    "bookId": "book-014",
+    "dueInDays": 10
+  },
+  {
+    "id": "loan-015",
+    "studentId": "student-005",
+    "bookId": "book-015",
+    "dueInDays": -11,
+    "returnedDaysAgo": 1
+  },
+  {
+    "id": "loan-016",
+    "studentId": "student-006",
+    "bookId": "book-016",
+    "dueInDays": -7
+  },
+  {
+    "id": "loan-017",
+    "studentId": "student-006",
+    "bookId": "book-017",
+    "dueInDays": 2
+  },
+  {
+    "id": "loan-018",
+    "studentId": "student-006",
+    "bookId": "book-018",
+    "dueInDays": 14
+  },
+  {
+    "id": "loan-019",
+    "studentId": "student-007",
+    "bookId": "book-019",
+    "dueInDays": 0
+  },
+  {
+    "id": "loan-020",
+    "studentId": "student-007",
+    "bookId": "book-020",
+    "dueInDays": -12,
+    "returnedDaysAgo": 5
+  },
+  {
+    "id": "loan-021",
+    "studentId": "student-007",
+    "bookId": "book-021",
+    "dueInDays": 30
+  },
+  {
+    "id": "loan-022",
+    "studentId": "student-008",
+    "bookId": "book-022",
+    "dueInDays": -3
+  },
+  {
+    "id": "loan-023",
+    "studentId": "student-008",
+    "bookId": "book-023",
+    "dueInDays": 9
+  },
+  {
+    "id": "loan-024",
+    "studentId": "student-008",
+    "bookId": "book-024",
+    "dueInDays": -8,
+    "returnedDaysAgo": 3
+  }
+]

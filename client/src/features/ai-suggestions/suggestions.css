@@ -1,0 +1,58 @@
+.suggestion-panel {
+  display: grid;
+  gap: var(--space-4);
+  grid-column: 1 / -1;
+}
+.suggestion-panel h2 {
+  margin-block-start: var(--space-2);
+}
+.suggestion-panel__heading,
+.suggestion-draft,
+.suggestion-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.suggestion-panel__heading > span {
+  color: var(--color-text-muted);
+}
+.suggestion-list {
+  display: grid;
+  gap: var(--space-3);
+}
+.suggestion-draft {
+  border-block-start: 1px solid var(--color-border);
+  padding-block-start: var(--space-3);
+}
+.suggestion-draft > div {
+  display: grid;
+  min-width: 180px;
+}
+.suggestion-draft > div span {
+  color: var(--color-text-muted);
+}
+.suggestion-draft label {
+  display: grid;
+  flex: 1;
+  gap: var(--space-1);
+}
+.suggestion-draft label span {
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+.suggestion-error {
+  color: var(--color-danger);
+}
+.suggestion-accepted {
+  color: var(--color-success);
+  font-weight: 700;
+}
+@media (max-width: 48rem) {
+  .suggestion-panel__heading,
+  .suggestion-draft,
+  .suggestion-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

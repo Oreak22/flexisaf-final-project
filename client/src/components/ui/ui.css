@@ -211,8 +211,10 @@ button.ui-chip {
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-surface);
-  box-shadow: var(--shadow-sm);
-  padding: var(--space-4);
+  box-shadow:
+    0 1px 2px rgb(28 36 51 / 5%),
+    0 8px 24px rgb(28 36 51 / 5%);
+  padding: var(--space-5);
 }
 
 .ui-card--flat {
@@ -220,11 +222,22 @@ button.ui-chip {
 }
 
 .ui-card--interactive {
-  transition: box-shadow 120ms ease;
+  border-color: transparent;
+  box-shadow:
+    0 1px 3px rgb(28 36 51 / 8%),
+    0 10px 30px rgb(28 36 51 / 6%);
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    border-color 160ms ease;
 }
 
 .ui-card--interactive:hover {
-  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary-100);
+  box-shadow:
+    0 4px 10px rgb(28 36 51 / 9%),
+    0 18px 38px rgb(28 36 51 / 10%);
+  transform: translateY(-3px);
 }
 
 .ui-avatar {

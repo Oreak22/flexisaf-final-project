@@ -1,0 +1,13 @@
+{
+  "puzzles": ["mystery", "clues", "secrets", "observation"],
+  "courage": ["resilience", "bravery", "teamwork"],
+  "space": ["astronomy", "planets", "science", "invention"],
+  "nature": ["animals", "ocean", "weather", "gardening"],
+  "science": ["discovery", "observation", "invention", "nature"],
+  "friendship": ["community", "neighbors", "teamwork", "belonging"],
+  "family": ["belonging", "community", "gardening"],
+  "history": ["history", "resilience", "community"],
+  "books": ["reading", "library", "learning", "story"],
+  "mystery": ["puzzles", "clues", "observation", "secrets"],
+  "imagination": ["creativity", "story", "celebration"]
+}
