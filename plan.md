@@ -352,8 +352,9 @@ Each phase ends with working, committed code, passing tests, and a short README 
 
 ### Phase 10 — Documentation & Showcase
 
-- [ ] Finish README (see outline below), add screenshots/GIFs, seed-data notes, and test instructions.
-- [ ] Final cleanup, tag a release (`v1.0.0`), record a short demo walkthrough.
+- [x] Finish README (see outline below), add screenshots, seed-data notes, and test instructions.
+- [x] Run final tests, lint, formatting checks, and client build; record a short demo walkthrough.
+- [ ] Tag release (`v1.0.0`) from a stable, committed release candidate after merge and release review.
 - **Done when:** a new developer can clone, install, run, and test in under 10 minutes.
 
 ---
