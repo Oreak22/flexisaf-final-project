@@ -2,16 +2,9 @@
 
 A responsive school library prototype for finding books, requesting reservations, checking borrowing history, and reviewing due-date alerts. Related-book suggestions combine a deterministic catalogue scorer with an optional Gemini integration; suggestions stay editable until a student accepts them.
 
-**Status:** Showcase-ready prototype. The roadmap is in [plan.md](./plan.md), and implementation trade-offs are recorded in [docs/decisions.md](./docs/decisions.md).
+## Live app
 
-## Features
-
-- Search 50 fictional catalogue records by title, author, theme, genre, reading level, and availability.
-- View book details and request or cancel reservations with conflict feedback.
-- Review seeded loans and date-aware overdue or due-soon alerts.
-- Generate editable related-book drafts with Gemini when configured, or use the local rule-based fallback.
-- Handle loading, empty, offline, timeout, retry, and failure states consistently.
-- Use a responsive interface with keyboard navigation, accessible labels, and shared design tokens.
+![Deployement Link](docs/screenshots/catalogue.png)
 
 ## Screenshots
 
@@ -19,7 +12,17 @@ A responsive school library prototype for finding books, requesting reservations
 
 ![Editable related-book suggestion draft](docs/screenshots/book-detail.png)
 
-## Quick Start
+## Project Decisions
+
+The prototype favors seeded in-memory data and a mock student identity to keep the primary flows runnable without infrastructure. AI suggestions are advisory drafts and are neither persisted nor applied before acceptance. The client and Express API are separate services; `/api/*` routes to the API while other paths route to the client on Vercel. Future work could add real authentication and roles, a librarian dashboard, persistent storage, outbound notifications, barcode scanning, localization, and a dark theme.
+
+See [docs/decisions.md](./docs/decisions.md) for implementation trade-offs and [plan.md](./plan.md) for the phase history.
+
+## Presentation
+
+[View the School Library Presentation](./School%20Library%20Presentation.pdf)
+
+## Run Locally
 
 Requirements: Node.js 20 or newer and npm.
 
@@ -39,6 +42,15 @@ cp server/.env.example server/.env
 ```
 
 Set `GEMINI_API_KEY` in `server/.env`. Without a key, the API returns rule-based suggestions. Never put the key in client code or Vite environment variables. Restart the server after changing environment values.
+
+## Features
+
+- Search 50 fictional catalogue records by title, author, theme, genre, reading level, and availability.
+- View book details and request or cancel reservations with conflict feedback.
+- Review seeded loans and date-aware overdue or due-soon alerts.
+- Generate editable related-book drafts with Gemini when configured, or use the local rule-based fallback.
+- Handle loading, empty, offline, timeout, retry, and failure states consistently.
+- Use a responsive interface with keyboard navigation, accessible labels, and shared design tokens.
 
 ## Demo
 
@@ -120,9 +132,3 @@ For local async-state demos, append `?simulate=slow` or `?simulate=error` to an 
 ## Accessibility And Responsive Design
 
 The interface is designed mobile-first and was checked at 360, 768, 1024, and 1280 pixel widths. Shared controls and pages use semantic elements, visible focus states, accessible names, and live regions for asynchronous alerts. The client bundles Merriweather, Nunito Sans, and JetBrains Mono locally through Fontsource packages.
-
-## Decisions And Future Work
-
-The prototype favors seeded in-memory data and a mock student identity to keep the primary flows runnable without infrastructure. AI suggestions are advisory drafts and are neither persisted nor applied before acceptance. Future work could add real authentication and roles, a librarian dashboard, persistent storage, outbound notifications, barcode scanning, localization, and a dark theme.
-
-See [docs/decisions.md](./docs/decisions.md) for decisions and [plan.md](./plan.md) for the phase history.
