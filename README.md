@@ -4,7 +4,7 @@ A responsive school library prototype for finding books, requesting reservations
 
 ## Live app
 
-![Deployement Link](docs/screenshots/catalogue.png)
+![Deployement Link](https://flexisaf-finalproject.vercel.app/)
 
 ## Screenshots
 
